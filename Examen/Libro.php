@@ -1,6 +1,6 @@
 <?php
 
-// Aqui creamos la clase persona
+// Aqui creamos la clase Libro
 class Libro {
 // Aqui creamos la clase
     public $isbn;
@@ -43,7 +43,7 @@ class Libro {
         $this->ano_publicacion = $ano_publicacion;
     }
 
-    // Esta seccion es para todos lo get de Persona
+    // Esta seccion es para todos lo get de Libro
     public function getIsbn() {
         return $this->isbn;
     }
@@ -58,7 +58,7 @@ class Libro {
     }
 }
 
-// Aqui llamo a la clase Persona
+// Aqui llamo a la clase Libro
 $libro = new Libro();
 
 // Y aqui asigno los datos
